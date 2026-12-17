@@ -16,11 +16,11 @@ This project started as an opportunity to explore game development, experiment w
 Play the latest version of VREXXOR on itch.io:
 
 https://wnxvra.itch.io/verxxor
-1.open the link 
-2.and you will go to a page called itch 
-3.and you may have to press play or start button 
-4.then wait for a few sec's then you can play it 
-
+1.open the link                                                                                            
+2.and you will go to a page called itch                                                                     
+3.and you may have to press play or start button                                                              
+4.then wait for a few sec's then you can play it                                                             
+                                                                                             
 -errors while trying to play--try with the link given,and after pressing play wait for a few sec's to play 
 
 # CONTROLS
