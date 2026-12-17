@@ -11,6 +11,9 @@ not much from the new update but yea the new level took all the things
 
 This project started as an opportunity to explore game development, experiment with gameplay mechanics, and turn ideas into something playable. It's an ongoing project, and every update brings something new to learn and improve.
 
+# set up
+to edit it download it from itch.io and unzip it then you will get some files(the .pck is main) and open them in godot which is free and you are good to go
+
 # PLAY THE GAME
 
 Play the latest version of VREXXOR on itch.io:
