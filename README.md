@@ -11,11 +11,13 @@ not much from the new update but yea the new level took all the things
 
 This project started as an opportunity to explore game development, experiment with gameplay mechanics, and turn ideas into something playable. It's an ongoing project, and every update brings something new to learn and improve.
 
-Play the Game
+##Play the Game
 
 Play the latest version of VREXXOR on itch.io:
 
 https://wnxvra.itch.io/verxxor
+open the link and you will go to a page called itch and you may have to press play or start button then wait for a few sec's then you can play it 
+errors while trying to play--try with the link given,and after pressing play wait for a few sec's to play 
 
 Controls
 Desktop
